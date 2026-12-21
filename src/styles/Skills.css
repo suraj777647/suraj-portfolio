@@ -1,0 +1,120 @@
+.skills__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+@media (min-width: 640px) {
+  .skills__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .skills__grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+  }
+}
+
+.skill-card {
+  padding: 1.65rem;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  --card-accent: var(--accent-blue-light);
+  --card-accent-bg: rgba(59, 130, 246, 0.12);
+  --card-accent-border: rgba(59, 130, 246, 0.28);
+}
+
+.skill-card--purple {
+  --card-accent: var(--accent-purple-light);
+  --card-accent-bg: rgba(139, 92, 246, 0.12);
+  --card-accent-border: rgba(139, 92, 246, 0.28);
+}
+
+.skill-card--cyan {
+  --card-accent: #38bdf8;
+  --card-accent-bg: rgba(6, 182, 212, 0.12);
+  --card-accent-border: rgba(6, 182, 212, 0.28);
+}
+
+.skill-card--indigo {
+  --card-accent: #818cf8;
+  --card-accent-bg: rgba(99, 102, 241, 0.12);
+  --card-accent-border: rgba(99, 102, 241, 0.28);
+}
+
+.skill-card--emerald {
+  --card-accent: var(--accent-emerald-light);
+  --card-accent-bg: rgba(16, 185, 129, 0.12);
+  --card-accent-border: rgba(16, 185, 129, 0.28);
+}
+
+.skill-card__header {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  margin-bottom: 0.7rem;
+}
+
+.skill-card__icon {
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--card-accent-bg);
+  border: 1px solid var(--card-accent-border);
+  color: var(--card-accent);
+  flex-shrink: 0;
+}
+
+.skill-card__title {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.25;
+}
+
+.skill-card__desc {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  margin-bottom: 1.25rem;
+}
+
+.skill-card__items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-top: auto;
+}
+
+.skill-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.5rem 0.85rem;
+  border-radius: var(--radius-sm);
+  background: rgba(6, 11, 22, 0.75);
+  border: 1px solid var(--border-subtle);
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  transition: border-color var(--transition-fast), color var(--transition-fast),
+    background var(--transition-fast), transform var(--transition-fast);
+}
+
+.skill-chip svg {
+  color: var(--card-accent);
+  flex-shrink: 0;
+}
+
+.skill-chip:hover {
+  border-color: var(--card-accent-border);
+  background: var(--card-accent-bg);
+  color: var(--text-primary);
+  transform: translateY(-2px);
+}
