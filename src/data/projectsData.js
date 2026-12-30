@@ -20,7 +20,7 @@ export const projectsData = [
       'Authentication',
       'Admin Panel',
     ],
-    liveUrl: 'https://grocery-eta-steel.vercel.app/'
+    liveUrl: 'https://grocery-eta-steel.vercel.app/',
     githubUrl: null, // Add your repository URL here to display the GitHub button
     accent: 'blue',
   },
